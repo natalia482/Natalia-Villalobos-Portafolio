@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Natalia Villalobos</title>
+    <title>Ing. Natalia Villalobos</title>
 
     <!--Bootstrap-->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
@@ -12,20 +12,402 @@
     <!--Bootstrap iconos-->
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
 
+    <!--Fonts de texto-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;family=Modak&amp;family=Share+Tech+Mono&amp;display=swap">
 
-
-    <!--js-->
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
-        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
-        crossorigin="anonymous"></script>
     <link rel="stylesheet" href="css/styles.css">
 </head>
 
 <body>
+    <section class="intro" id="intro">
 
+        <div class="intro-header">
+            <span>NV — PORTAFOLIO</span>
+            <span>2026</span>
+        </div>
+
+        <div class="intro-contenido">
+            <div class="intro-linea">
+                <span class="intro-texto">HOLA,</span>
+                <span class="intro-hover" aria-hidden="true">
+                    BIENVENIDO
+                </span>
+            </div>
+            <div class="intro-linea">
+                <span class="intro-texto">SOY NATALIA</span>
+                <span class="intro-hover" aria-hidden="true">
+                    INGENIERA
+                </span>
+            </div>
+            <div class="intro-linea">
+                <span class="intro-texto">CREO IDEAS</span>
+                <span class="intro-hover" aria-hidden="true">
+                    DESARROLLO
+                </span>
+            </div>
+            <div class="intro-linea">
+                <span class="intro-texto">EN CÓDIGO.</span>
+                <span class="intro-hover" aria-hidden="true">
+                    SOLUCIONES.
+                </span>
+            </div>
+        </div>
+        <div class="intro-footer">
+            <span>01 / INTRODUCCIÓN</span>
+            <a href="#inicio" class="intro-scroll">
+                EXPLORAR
+                <span aria-hidden="true">↓</span>
+            </a>
+        </div>  
+    </section>
+
+    <header class="header-principal">
+        <nav class="navbar navbar-expand-lg navbar-dark">
+            <div class="container">
+                <a class="navbar-brand logo" href="#inicio">
+                    NV
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal"
+                    aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir menú">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="menuPrincipal">
+                    <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-4">
+                        <li class="nav-item">
+                            <a class="nav-link active" href="#inicio">
+                                Inicio
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#sobre-mi">
+                                Sobre mí
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#proyectos">
+                                Proyectos
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#tecnologias">
+                                Tecnologías
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#contacto">
+                                Contacto
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="inicio" class="hero">
+            <div class="container">
+                <div class="row align-items-center gy-4">
+                    <div class="col-lg-6 hero-contenido reveal">
+                        <p class="hero-saludo">Hola, soy</p>
+                        <h1 class="hero-nombre">
+                            NATALIA
+                            <span>VILLALOBOS</span>
+                        </h1>
+                        <h2 class="hero-profesion">
+                            Ingeniera de Sistemas y Computación
+                        </h2>
+                        <p class="hero-descripcion">
+                            Apasionada por transformar problemas cotidianos
+                            en soluciones tecnológicas creativas, escalables
+                            y con impacto real.
+                        </p>
+                        <div class="hero-botones d-flex flex-wrap gap-3">
+                            <a href="#proyectos" class="btn btn-rosa">
+                                <i class="bi bi-code-slash"></i>
+                                Ver proyectos
+                            </a>
+                            <a href="assets/CV-BRIYIT-NATALIA-VILLALOBOS-RODRIGUEZ.pdf" class="btn btn-contorno"
+                                download>
+                                <i class="bi bi-download"></i>
+                                Descargar CV
+                            </a>
+                        </div>
+                    </div>
+                    <div class="col-lg-6 hero-imagen reveal">
+                        <div class="avatar-fondo">
+                            <img src="assets/avatar.svg" alt="Avatar ilustrado de Natalia Villalobos"
+                                class="avatar img-fluid">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <section class="barra-redes">
+            <div class="container">
+                <div class="redes-contenido">
+                    <h2>Contáctame</h2>
+                    <div class="redes-enlaces">
+                        <a href="#" class="red-social" data-pendiente="GitHub" aria-label="GitHub">
+                            <i class="bi bi-github"></i>
+                            <span>GitHub</span>
+                        </a>
+
+                        <a href="#" class="red-social" data-pendiente="LinkedIn" aria-label="LinkedIn">
+                            <i class="bi bi-linkedin"></i>
+                            <span>LinkedIn</span>
+                        </a>
+                        <a href="#" class="red-social" data-pendiente="correo" aria-label="Correo electrónico">
+                            <i class="bi bi-envelope"></i>
+                            <span>Email</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <section id="sobre-mi" class="sobre-mi seccion">
+            <div class="container">
+                <div class="sobre-mi-panel reveal">
+                    <div class="row align-items-center gy-4">
+                        <div class="col-lg-6">
+                            <h2 class="titulo-seccion">
+                                Sobre mí
+                            </h2>
+                            <p class="sobre-mi-texto">
+                                Ingeniera de Sistemas y Computación,
+                                amante de los animales y del desarrollo
+                                de software. Disfruto el ciclo completo
+                                del desarrollo: desde el análisis y la
+                                recolección de datos hasta la construcción
+                                de aplicaciones web escalables, abarcando
+                                tanto el frontend como el backend.
+                            </p>
+                        </div>
+
+                        <div class="col-lg-6">
+                            <div class="row text-center gy-3">
+                                <div class="col-4 estadistica">
+                                    <i class="bi bi-laptop"></i>
+                                    <strong>+3</strong>
+                                    <span>Proyectos completos</span>
+                                </div>
+                                <div class="col-4 estadistica">
+                                    <i class="bi bi-people"></i>
+                                    <strong>100%</strong>
+                                    <span>Compromiso</span>
+                                </div>
+                                <div class="col-4 estadistica">
+                                    <i class="bi bi-mortarboard"></i>
+                                    <strong class="estadistica-texto">
+                                        Siempre
+                                    </strong>
+                                    <span>Aprendiendo</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="proyectos" class="proyectos seccion">
+            <div class="container">
+                <div class="seccion-encabezado reveal">
+                    <h2 class="titulo-seccion">
+                        <i class="bi bi-code-slash"></i>
+                        Proyectos
+                    </h2>
+                    <p>
+                        Una selección de proyectos en los que he trabajado.
+                    </p>
+                </div>
+
+                <div class="row g-4">
+                    <div class="col-md-6 col-lg-4">
+                        <article class="card proyecto-card h-100 reveal">
+                            <img src="assets/inventivo.png" class="card-img-top" alt="Vista del sistema Inventivo"
+                                loading="lazy">
+                            <div class="card-body">
+                                <h3 class="card-title">Inventivo</h3>
+                                <p class="card-text">
+                                    Sistema de gestión de inventarios,
+                                    insumos y remisiones para viveros
+                                    de la región del Sumapaz.
+                                </p>
+                                <div class="proyecto-tecnologias">
+                                    <span>Flutter</span>
+                                    <span>PHP</span>
+                                    <span>MySQL</span>
+                                </div>
+                                <div class="proyecto-enlaces">
+                                    <a href="#" data-pendiente="repositorio de Inventivo">
+                                        <i class="bi bi-github"></i>
+                                        GitHub
+                                    </a>
+                                    <a href="https://inventivo-viveros.onrender.com" target="_blank"
+                                        rel="noopener noreferrer">
+                                        <i class="bi bi-box-arrow-up-right"></i>
+                                        Ver en vivo
+                                    </a>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4">
+                        <article class="card proyecto-card h-100 reveal">
+                            <img src="assets/cfp.png" class="card-img-top"
+                                alt="Landing page de Campesinos Forjadores de Paz" loading="lazy">
+                            <div class="card-body">
+                                <h3 class="card-title">
+                                    Campesinos Forjadores de Paz
+                                </h3>
+                                <p class="card-text">
+                                    Landing page institucional para
+                                    la asociación CFP, ubicada en
+                                    Silvania, Cundinamarca.
+                                </p>
+                                <div class="proyecto-tecnologias">
+                                    <span>Astro</span>
+                                    <span>GSAP</span>
+                                    <span>JavaScript</span>
+                                </div>
+                                <div class="proyecto-enlaces">
+                                    <a href="#" data-pendiente="repositorio de CFP">
+                                        <i class="bi bi-github"></i>
+                                        GitHub
+                                    </a>
+                                    <a href="#" data-pendiente="demo de CFP">
+                                        <i class="bi bi-box-arrow-up-right"></i>
+                                        Ver en vivo
+                                    </a>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4">
+                        <article class="card proyecto-card h-100 reveal">
+                            <img src="assets/giftcraft.png" class="card-img-top" alt="Vista de la plataforma GiftCraft"
+                                loading="lazy">
+                            <div class="card-body">
+                                <h3 class="card-title">GiftCraft</h3>
+                                <p class="card-text">
+                                    Plataforma para la creación y
+                                    personalización de regalos virtuales.
+                                </p>
+                                <div class="proyecto-tecnologias">
+                                    <span>Java</span>
+                                    <span>Spring Boot</span>
+                                    <span>JavaScript</span>
+                                </div>
+                                <div class="proyecto-enlaces">
+                                    <a href="https://github.com/Maurux01/GiftCraft-Backend" target="_blank"
+                                        rel="noopener noreferrer">
+                                        <i class="bi bi-github"></i>
+                                        GitHub
+                                    </a>
+                                    <a href="#" data-pendiente="demo de GiftCraft">
+                                        <i class="bi bi-box-arrow-up-right"></i>
+                                        Ver en vivo
+                                    </a>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="tecnologias" class="tecnologias seccion">
+            <div class="container">
+                <div class="tecnologias-panel reveal">
+                    <h2 class="titulo-seccion">
+                        <i class="bi bi-layers"></i>
+                        Tecnologías & Herramientas
+                    </h2>
+                    <div class="tecnologias-lista">
+                        <span class="tecnologia">
+                            <i class="bi bi-filetype-html"></i> HTML
+                        </span>
+                        <span class="tecnologia">
+                            <i class="bi bi-filetype-css"></i> CSS
+                        </span>
+                        <span class="tecnologia">
+                            <i class="bi bi-filetype-js"></i> JavaScript
+                        </span>
+                        <span class="tecnologia">Bootstrap</span>
+                        <span class="tecnologia">Astro</span>
+                        <span class="tecnologia">GSAP</span>
+                        <span class="tecnologia">Java</span>
+                        <span class="tecnologia">Spring Boot</span>
+                        <span class="tecnologia">PHP</span>
+                        <span class="tecnologia">Flutter</span>
+                        <span class="tecnologia">MySQL</span>
+                        <span class="tecnologia">PostgreSQL</span>
+                        <span class="tecnologia">Python</span>
+                        <span class="tecnologia">
+                            <i class="bi bi-git"></i> Git
+                        </span>
+
+                        <span class="tecnologia">
+                            <i class="bi bi-github"></i> GitHub
+                        </span>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer id="contacto" class="footer">
+        <div class="container">
+            <div class="row align-items-center gy-4">
+                <div class="col-lg-4">
+                    <p class="footer-pregunta">
+                        ¿Trabajamos juntos?
+                    </p>
+                    <h2>Contáctame</h2>
+                </div>
+                <div class="col-lg-5">
+                    <p class="footer-descripcion">
+                        Si tienes una idea, proyecto o quieres conocer
+                        más sobre mi trabajo, hablemos.
+                    </p>
+                </div>
+                <div class="col-lg-3 text-lg-end">
+                    <a href="#" data-pendiente="correo de contacto" class="btn btn-rosa">
+                        <i class="bi bi-send"></i>
+                        Enviar mensaje
+                    </a>
+                </div>
+            </div>
+
+            <div class="footer-inferior">
+                <span>
+                    © <span id="anioActual"></span>
+                    Natalia Villalobos
+                </span>
+                <a href="#inicio">
+                    Volver arriba
+                    <i class="bi bi-arrow-up"></i>
+                </a>
+            </div>
+        </div>
+    </footer>
 
     <!--js-->
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
     <script src="js/app.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
 
 </body>
 
