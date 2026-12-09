@@ -691,7 +691,7 @@ button:focus-visible {
     transition: color var(--transicion);
 }
 
-.enlace-pendiente {
+.enlace-redes {
     opacity: 0.7;
     cursor: default;
 }
